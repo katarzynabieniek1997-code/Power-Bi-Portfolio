@@ -19,5 +19,5 @@ A comprehensive analysis of New York City taxi trips, exploring demand patterns,
 
 **Tools:** Power BI, Power Query, DAX, Figma
 
-- [View interactive report](LINK_DO_RAPORTU)
+- [View interactive report](https://app.powerbi.com/view?r=eyJrIjoiMDIyMDg5ZDItMzAwZS00ZmViLTg5Y2YtYzNkMzNmY2JiNTRhIiwidCI6IjNkZmU5YWI2LTgxYmYtNDkxYy1iNjcwLTAxYzgyNGEwOWUxOSJ9)
 - [Project documentation](LINK_DO_DOKUMENTACJI)
