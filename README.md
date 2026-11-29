@@ -8,7 +8,8 @@ An interactive dashboard exploring customer churn patterns, customer demographic
 
 **Tools:** Power BI, Power Query, DAX, Figma
 
-- [View interactive report](LINK_DO_RAPORTU)
+- [View interactive report](<img width="218" height="208" alt="image" src="https://github.com/user-attachments/assets/a02defc1-e99b-404e-8b35-d529c778040b" />
+)
 - [Project documentation](LINK_DO_DOKUMENTACJI)
 
 ---
