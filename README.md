@@ -15,7 +15,7 @@ An interactive dashboard exploring customer churn patterns, customer demographic
 
 ### 02. NYC Taxi Trips 2025
 
-A comprehensive analysis of New York City taxi trips, exploring demand patterns, revenue, popular routes, payment methods and passenger tipping behaviour.
+A comprehensive analysis of nearly 47 million New York City Yellow Taxi trips in 2025, exploring demand patterns, revenue performance, geographical distribution, popular routes and passenger behaviour.
 
 **Tools:** Power BI, Power Query, DAX, Figma
 
